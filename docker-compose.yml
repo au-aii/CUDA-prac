@@ -1,0 +1,9 @@
+services:
+  pycuda-dev:
+    build: .
+    container_name: pycuda-env
+    ports:
+      - "8888:8888"
+    volumes:
+      - E:\cuda-dev:/workspace
+    command: tail -f /dev/null
